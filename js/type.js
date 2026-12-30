@@ -2,7 +2,7 @@ import { showMessage, hideMessage } from './messages.js';
 import { settings, tw, initSettings, updateSetting } from './settings.js';
 import { copyText, clearText, cutText } from './text-functions.js';
 import { eyeFollower } from './eye-follower.js';
-import { startEyeMsg, stopEyeMsg } from './eye-msg-functions.js';
+import { startEyeMsg, stopEyeMsg, setEyeMsgFocus } from './eye-msg-functions.js';
 import { startCamera } from './camera.js';
 
 await initSettings();
